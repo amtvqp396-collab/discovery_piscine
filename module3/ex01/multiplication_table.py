@@ -1,3 +1,5 @@
+
+#!/usr/bin/env python3
 number = int(input("Enter a number: "))
 
 counter = 0
