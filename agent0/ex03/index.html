@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>**Summit Stalls on Global Crisis as Nations Agree to Extend Diplomatic Talks**</p>
+            <br>
+            <p>Leaders from several countries convened this week at an international summit to confront a widening global crisis. The gathering, dominated by calls for diplomatic solutions and regional stability, ended without a concrete resolution, but with a pledge to keep the dialogue open.</p>
+            <br>
+            <p>The agenda centered on three core objectives: charting diplomatic pathways to de‑escalate tensions, safeguarding regional stability, and preventing the crisis from spiralling further. Delegates exchanged assessments of the threat’s scope, weighing the urgency of coordinated action against the constraints of their own national agendas.</p>
+            <br>
+            <p>While a number of participants urged immediate cooperation—citing the risk of rapid deterioration—others stressed the need to protect sovereign interests before committing to any binding measures. This divergence underscored the delicate balance between collective security and individual policy priorities that has long complicated multilateral crisis management.</p>
+            <br>
+            <p>In the closing session, the summit’s chair announced that the participants had reached a consensus to continue diplomatic talks, acknowledging that a final solution remained out of reach. The statement emphasized continuity over certainty, reflecting both the seriousness of the crisis and the diplomatic impasse that still prevails.</p>
+            <br>
+            <p>*“Our commitment to keep the conversation alive is the only realistic path forward in these uncertain times,”* said a fictional participant, a senior diplomat from a non‑named nation, illustrating the prevailing sentiment among the delegates.</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>**Title:** *World Leaders Convene to Discuss Crisis, Agree to Keep Discussing It*</p>
+            <br>
+            <p>**Introduction**</p>
+            <p>An assembly of senior officials from a handful of unnamed nations gathered this week for an international summit whose primary agenda was a “growing global crisis.” The gathering, unsurprisingly, focused on diplomatic solutions, regional stability and the ever‑popular pastime of preventing further escalation.</p>
+            <br>
+            <p>**Body**</p>
+            <p>The summit opened with a chorus of polite applause as participants exchanged pleasantries and reaffirmed their collective commitment to “talking things out.” In a display of diplomatic choreography, some delegations advocated for immediate cooperation, while others reminded the room that national interests, like a well‑kept garden, require regular pruning.</p>
+            <br>
+            <p>Throughout the two‑day session, the discussion oscillated between earnest proposals for stability and the inevitable reminder that every nation must first protect its own borders, economies and, occasionally, its dignity. The atmosphere was one of calm optimism, punctuated only by the occasional sigh when a participant realized that “immediate cooperation” might conflict with “protecting national interests.”</p>
+            <br>
+            <p>When the final plenary concluded, the leaders signed an agreement to continue diplomatic talks—a document that, by all accounts, contains no concrete solution but does guarantee a steady supply of future meetings. The resolution, praised for its thoroughness, ensures that the crisis will remain a topic of conversation for as long as the world’s conference rooms stay booked.</p>
+            <br>
+            <p>**Closing Quote**</p>
+            <p>*“We have successfully postponed any decisive action while preserving the illusion of progress,”* said a fictional delegate, who wished to remain anonymous.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
